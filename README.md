@@ -6,3 +6,5 @@ this youtube playlist: [Assembly playlist](https://www.youtube.com/watch?v=nKcp1
 Here use:
 - Ubuntu 
 - NASM
+- gcc
+- gdb
